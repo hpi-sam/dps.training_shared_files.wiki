@@ -1,1 +1,1 @@
-# [This wiki is not used. Instead, please visit the wiki of the Helper app, where all topics regarding the frontend of the digital dps are discussed.](https://github.com/hpi-sam/BPMANV-App/wiki)
+# [This wiki is not used. Instead, please visit the wiki of the Player app, where all topics regarding the frontend of the digital dps are discussed.](https://github.com/hpi-sam/dps.training_player/wiki)
